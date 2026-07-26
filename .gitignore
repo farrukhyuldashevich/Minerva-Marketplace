@@ -1,34 +1,13 @@
-# Python virtual environments
-.venv/
-backend/.venv/
-
-# Local database
-backend/instance/
-*.db
-
-# Python cache
-__pycache__/
-*.pyc
-
-# pytest
-.pytest_cache/
-
-# VSCode
-.vscode/
-
-# macOS
+node_modules/
+.env
 .DS_Store
-
-# Python
+dist/
+build/
+.venv/
 venv/
 __pycache__/
 *.pyc
 instance/
-
-# Node
-node_modules/
-
-
-# Uploaded listing images (keep folder via .gitkeep)
-backend/static/uploads/*
-!backend/static/uploads/.gitkeep
+*.db
+*.sqlite3
+.ipynb_checkpoints/
